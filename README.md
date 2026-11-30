@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://aden1101.github.io/videomemory/">Project page</a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="Aden_ELMI.pdf">CV</a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/aden-elmi-262129137/">LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:aden.elmi@enpc.fr">aden.elmi@enpc.fr</a>
 </p>
@@ -18,20 +18,13 @@ I'm an engineering student at École des Ponts, in applied mathematics and compu
 
 ### Experience
 
-- **Harvard AI and Robotics Lab**, research intern, Boston, 2026<br>
-  Memory for long video generation. I added a test-time-trained memory module to LongLive, an autoregressive video diffusion model, built the multi-GPU training pipeline in PyTorch and evaluated it on VBench. The method and the results are on the [project page](https://aden1101.github.io/videomemory/), and the code is [on GitHub](https://github.com/Aden1101/VideoMemory).
-- **Tetrixx**, AI engineer intern, Singapore, 2025<br>
-  Designed and built a multi-agent architecture on MCP servers to resolve supply-chain issues, with agent tools calling external APIs, deployed on Google Cloud.
+- **Harvard AI and Robotics Lab**, research intern, Boston, 2026<br>Memory for long video generation. I added a test-time-trained memory module to LongLive, an autoregressive video diffusion model, built the multi-GPU training pipeline in PyTorch and evaluated it on VBench.
+- **Tetrixx**, AI engineer intern, Singapore, 2025<br>Designed and built a multi-agent architecture on MCP servers to resolve supply-chain issues, with agent tools calling external APIs, deployed on Google Cloud.
 
 ### Projects
 
-- **[Crowd simulation at a train/platform interface](https://github.com/Aden1101/crowd-simulation)**, Python<br>
-  Real-time agent-based pedestrian simulation, where each agent optimizes a utility function (local density, distance to goal).
-- **A contrario edge detection**, C++<br>
-  Level lines extracted with the FLST tree, then two a contrario methods compared to select meaningful edges. Supervised by Pascal Monasse (IMAGINE lab, École des Ponts).
-- **Large-scale factory scheduling with Renault**, Python<br>
-  Simulated-annealing heuristic for instances too large for MILP solvers, selected to be presented to Renault.
-
-### Tools
-
-`Python` `PyTorch` `JAX` `C++` `Julia` `OpenCV` `scikit-learn` `SQL` `Google Cloud` `Git`
+- **[VideoMemory](https://github.com/Aden1101/VideoMemory)**<br>Test-time-trained memory for long autoregressive video generation, built on LongLive.
+- **Entering the Matrix**, with Ahmadou Aidara (private repo for now)<br>Do the motion cues that VGGT4D reads in VGGT's attention survive in the frozen VGGT-Ω? A training-free port that separates moving objects from the static scene in feed-forward 3D reconstruction, evaluated on DAVIS.
+- **[Diffusion Policy and learned world models](https://github.com/Aden1101/diffusion-policy-world-models)**, with Ahmadou Aidara<br>Diffusion Policy with flow matching on Push-T, and world models that rank policies without the simulator.
+- **[Crowd simulation](https://github.com/Aden1101/crowd-simulation)**, with Ahmadou Aidara<br>Real-time agent-based pedestrian simulation at a train/platform interface.
+- <img align="right" width="150" src="assets/cavescroll.gif" alt="CaveScroll gameplay"> **[CaveScroll](https://github.com/Twenst/APROG)**, with Titouan Ledauphin<br>Side-scrolling cave game in C++: a caver runs through obstacles while his lamp slowly fades.
